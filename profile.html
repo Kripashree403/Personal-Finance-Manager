@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profile</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+.profile-card{
+
+width:500px;
+
+margin:40px auto;
+
+background:white;
+
+padding:30px;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.profile-card h2{
+
+margin-bottom:20px;
+
+}
+
+.profile-card p{
+
+margin:15px 0;
+
+font-size:18px;
+
+}
+
+.profile-card strong{
+
+color:#444;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+
+<h2>💰 Finance</h2>
+
+<ul>
+
+<li onclick="location.href='dashboard.html'">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</li>
+
+<li onclick="location.href='income.html'">
+<i class="fa-solid fa-wallet"></i>
+Income
+</li>
+
+<li onclick="location.href='expense.html'">
+<i class="fa-solid fa-credit-card"></i>
+Expense
+</li>
+<li onclick="location.href='budget.html'">
+<i class="fa-solid fa-piggy-bank"></i>
+Budget
+</li>
+<li class="active">
+<i class="fa-solid fa-user"></i>
+Profile
+</li>
+
+ <li id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+</ul>
+
+</aside>
+
+<main class="main">
+
+<div class="profile-card">
+
+<h2>👤 My Profile</h2>
+
+<p><strong>Name :</strong> <span id="name"></span></p>
+
+<p><strong>Email :</strong> <span id="email"></span></p>
+
+<p><strong>User ID :</strong> <span id="uid"></span></p>
+
+<p><strong>Email Verified :</strong> <span id="verified"></span></p>
+
+<p><strong>Account Created :</strong> <span id="created"></span></p>
+
+</div>
+
+</main>
+
+</div>
+
+<script type="module" src="js/profile.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/form.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <h2>💰 Finance</h2>
+
+        <ul>
+
+            <li onclick="location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i> Dashboard
+            </li>
+
+            <li onclick="location.href='income.html'">
+                <i class="fa-solid fa-wallet"></i> Income
+            </li>
+
+            <li class="active" >
+                <i class="fa-solid fa-credit-card"></i> Expense
+            </li>
+            <li onclick="location.href='budget.html'">
+<i class="fa-solid fa-piggy-bank"></i>
+Budget
+</li>
+            <!-- <li>
+                <i class="fa-solid fa-chart-column"></i> Reports
+            </li> -->
+             <li id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+           <li onclick="location.href='profile.html'">
+<i class="fa-solid fa-user"></i>
+Profile
+</li>
+
+        </ul>
+
+    </aside>
+
+    <main class="main">
+
+        <div class="topbar">
+            <h2>Add Expense</h2>
+        </div>
+
+        <div class="form-container">
+
+            <form id="expenseForm">
+
+                <div class="input-group">
+                    <label>Category</label>
+
+                    <select id="category">
+
+                        <option>Food</option>
+                        <option>Travel</option>
+                        <option>Shopping</option>
+                        <option>Bills</option>
+                        <option>Rent</option>
+                        <option>Medical</option>
+                        <option>Entertainment</option>
+                        <option>Other</option>
+
+                    </select>
+                </div>
+
+                <div class="input-group">
+
+                    <label>Amount</label>
+
+                    <input type="number"
+                           id="amount"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Date</label>
+
+                    <input type="date"
+                           id="date"
+                           required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Description</label>
+
+                    <textarea
+                        id="description"
+                        rows="4"></textarea>
+
+                </div>
+
+                <button class="save-btn">
+
+                    Save Expense
+
+                </button>
+
+            </form>
+
+            <br><br>
+
+            <div class="table-section">
+
+                <h2>Expense History</h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Category</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Description</th>
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="expenseTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script type="module" src="js/expense.js"></script>
+
+</body>
+</html>
